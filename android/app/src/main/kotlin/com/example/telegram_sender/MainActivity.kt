@@ -1,4 +1,4 @@
-package com.example.telegram_sender
+package com.muttix.telegram_sender
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="telegram_sender"
+        android:label="Telegram Bot 消息发送器"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
